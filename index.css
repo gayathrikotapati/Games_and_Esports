@@ -527,7 +527,7 @@ body {
 }
 
 .background_img_soul {
-    background-image: url('https://res.cloudinary.com/mystyrkc/image/upload/f_auto/q_auto/Screenshot_2026-12-01_202848.png');
+    background-image: url('https://res.cloudinary.com/mystyrkc/image/upload/f_auto/q_auto/Screenshot_2026-12-02_230505.png');
     background-size: cover;
     /* margin-top: 50px; */
     margin-left: 20px;
@@ -538,7 +538,7 @@ body {
 }
 
 .background_img_soul1 {
-    background-image: url('https://res.cloudinary.com/lbnahtnz/image/upload/v1796195354/hq720.avif');
+    background-image: url('https://res.cloudinary.com/mystyrkc/image/upload/f_auto/q_auto/Screenshot_2026-12-02_230903.png');
     background-size: cover;
     /* margin-top: 50px; */
     margin-left: 20px;
@@ -583,7 +583,8 @@ body {
         display: grid;
         grid-template-columns: 1fr;
         gap: 20px;
-        justify-content: center;
+        /* justify-content: center; */
+        background-position: center;
     }
 
     .image_size {
@@ -601,49 +602,32 @@ body {
     }
 }
 
-@media screen and (min-width:768px) and (max-width:992px) {
+@media screen and (min-width:768px) and (max-width:1000px) {
     .video_page {
         display: grid;
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
         gap: 20px;
-        justify-content: center;
+        /* justify-content: center; */
+        background-position: 50% 50%;
     }
 
     .image_size {
-        height: 300px;
-        width: 550px;
+        height: auto;
+        width: auto;
         /* gap: 30px; */
+        /* background-size: cover; */
         margin-top: 50px;
     }
 
     .image_size1 {
-        height: 300px;
-        width: 550px;
+        height: 400px;
+        width: auto;
         margin-bottom: 40px;
+        margin-top: 50px;
         /* gap: 30px; */
     }
 }
 
-@media screen and (min-width: 993px) and (max-width:1000px) {
-    .video_page {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .image_size {
-        margin-top: 50px;
-        height: 400px;
-        width: auto;
-    }
-
-    .image_size1 {
-        margin-top: 50px;
-        height: 400px;
-        width: auto;
-        margin-bottom: 50px;
-    }
-}
 
 @media screen and (min-width: 1001px){
     .video_page {
@@ -654,14 +638,14 @@ body {
 
     .image_size {
         margin-top: 50px;
-        height: 350px;
-        width: auto;
+        height: 300px;
+        width: 500px;
     }
 
     .image_size1 {
         margin-top: 50px;
-        height: 350px;
-        width: auto;
+        height: 300px;
+        width: 500px;
         margin-bottom: 50px;
     }
 }
