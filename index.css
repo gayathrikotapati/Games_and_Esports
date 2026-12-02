@@ -653,3 +653,334 @@ body {
 .winning_color{
     color: #2382B7;
 }
+
+/* footer section */
+
+.footer {
+    width: 100%;
+    background-color: #08090b;
+    padding: 55px 30px 20px;
+    margin-top: 50px;
+    border-top: 1px solid #292929;
+}
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+
+    max-width: 1200px;
+    margin: auto;
+
+    align-items: start;
+}
+
+.footer-brand h1 {
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: -1px;
+    color: white;
+}
+
+.footer-brand h1 span {
+    color: #2382B7;
+}
+
+.footer-brand p {
+    color: #999999;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+.footer-socials a {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.footer-socials img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.footer-socials a:hover {
+    border-color: #2382B7;
+    transform: translateY(-5px);
+}
+.footer-handle {
+    display: inline-block;
+    color: #2382B7;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.footer-handle:hover {
+    color: white;
+}
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-column h3 {
+    color: #2382B7;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.footer-column a {
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: white;
+    transform: translateX(4px);
+}
+.footer-bottom {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    padding-top: 20px;
+
+    border-top: 1px solid #292929;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.footer-bottom p {
+    color: #888888;
+    font-size: 13px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#players,
+#about,
+#life,
+#shop {
+    scroll-margin-top: 90px;
+}
+
+@media screen and (max-width: 900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    body {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .players {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .soul-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .soul-top-right {
+        width: 100%;
+        text-align: left;
+    }
+
+    .soul-heading {
+        font-size: 48px;
+    }
+
+    .soul-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .soul-left,
+    .soul-right {
+        width: 100%;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        margin: 10px 12px;
+        padding: 8px 14px;
+        height: auto;
+        min-height: 54px;
+        border-radius: 32px;
+    }
+
+    body {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .logo {
+        gap: 0;
+    }
+
+    .logo h2 {
+        display: none;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        margin-left: auto;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .players {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .players-container h1 {
+        font-size: 30px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .coach-info {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .soul-section {
+        padding: 40px 20px;
+    }
+
+    .soul-heading {
+        font-size: 36px;
+    }
+
+    .soul-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .soul-stat-title {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .soul-stat-title br {
+        display: none;
+    }
+
+    .soul-video {
+        height: 350px;
+    }
+
+    .life-section {
+        padding: 40px 20px;
+    }
+
+    .life-heading {
+        font-size: 30px;
+    }
+
+    .life-card {
+        width: 220px;
+    }
+
+    .life-img {
+        height: 250px;
+    }
+
+
+    /* Footer Mobile */
+
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+    }
+
+    .footer-brand {
+        grid-column: span 2;
+    }
+
+    .footer-brand h1 {
+        font-size: 28px;
+    }
+
+    .footer-socials {
+        gap: 15px;
+    }
+
+    .footer-socials a {
+        width: 48px;
+        height: 48px;
+    }
+
+    .footer-socials img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .footer-column {
+        gap: 12px;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+    }
+
+    .footer-column a {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+}
