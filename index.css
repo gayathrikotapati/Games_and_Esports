@@ -1329,7 +1329,7 @@ body {
     }
 }
 
-@media screen and (min-width: 400px) and (max-width:600px) {
+@media screen and (min-width: 300px) and (max-width:600px) {
     .video_page {
         display: grid;
         grid-template-columns: 1fr;
