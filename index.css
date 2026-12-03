@@ -1,6 +1,6 @@
 * {
-    margin: 0;
-    padding: 0;
+    margin:0;
+
     box-sizing: border-box;
 }
 
@@ -12,8 +12,7 @@ body {
     background-color: #08090b;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
-    margin-left:100px;
-    margin-right:100px;
+    
     margin-top: 50px;
 }
 
@@ -28,12 +27,13 @@ html {
 }
 
 body {
-    margin: 0;
+    margin-left: 100px;
+    margin-right: 100px;
     padding: 0;
     background-color: #08090b;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
-    width: 100%;
+    /* width: 100%; */
     overflow-x: hidden;
     
 }
@@ -2083,7 +2083,7 @@ a {
 }
 
 .display-xl {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: clamp(3rem, 5.5vw, 4.75rem);
     font-weight: 400;
     line-height: 0.94;
@@ -2092,7 +2092,7 @@ a {
 }
 
 .display-lg {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: clamp(2.1rem, 3.5vw, 3.1rem);
     font-weight: 400;
     line-height: 0.98;
@@ -2101,7 +2101,7 @@ a {
 }
 
 .display-md {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: clamp(1.75rem, 2.5vw, 2.3rem);
     font-weight: 400;
     line-height: 1.02;
@@ -2110,7 +2110,7 @@ a {
 }
 
 .display-sm {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: 1.5rem;
     font-weight: 400;
     line-height: 1.05;
@@ -2222,7 +2222,7 @@ a {
 }
 
 .alumni-title {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: clamp(2rem, 3.2vw, 2.65rem);
     font-weight: 400;
     line-height: 1;
@@ -2243,7 +2243,7 @@ a {
 }
 
 .alumni-name {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: 1.5rem;
     font-weight: 400;
     line-height: 1.05;
@@ -2344,7 +2344,7 @@ a {
 }
 
 .kpi-value {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif */
     font-size: clamp(2.85rem, 4.4vw, 3.85rem);
     font-weight: 400;
     line-height: 1;
@@ -2386,7 +2386,7 @@ a {
 }
 
 .timeline-title {
-    font-family: "Anton", Impact, Arial, sans-serif;
+    /* font-family: "Anton", Impact, Arial, sans-serif; */
     font-size: 1.5rem;
     font-weight: 400;
     line-height: 1.05;
