@@ -2056,3 +2056,434 @@ html {
     }
 
 }
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+/* fans section */
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+/* Shared Typography */
+
+.kicker {
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: #787882;
+    margin-bottom: 14px;
+}
+
+.display-xl {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: clamp(3rem, 5.5vw, 4.75rem);
+    font-weight: 400;
+    line-height: 0.94;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.display-lg {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: clamp(2.1rem, 3.5vw, 3.1rem);
+    font-weight: 400;
+    line-height: 0.98;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.display-md {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: clamp(1.75rem, 2.5vw, 2.3rem);
+    font-weight: 400;
+    line-height: 1.02;
+    text-transform: uppercase;
+    color: #2382B7;
+}
+
+.display-sm {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.display-red {
+    color: #2382B7;
+    max-width: 14ch;
+}
+
+.meta-date {
+    font-size: 12.5px;
+    color: #787882;
+    margin-bottom: 10px;
+}
+
+.body-copy {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #a1a1aa;
+    margin-top: 12px;
+}
+
+.source-link {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 12.5px;
+    color: #787882;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.source-link:hover {
+    color: #ffffff;
+}
+
+/* Section 1: FOR THE FANS */
+
+.fans-section {
+    padding-top: 28px;
+}
+
+.section-header {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: end;
+    gap: 36px;
+    margin-bottom: 40px;
+}
+
+.section-lead {
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: #a1a1aa;
+}
+
+.fans-hero-grid {
+    display: grid;
+    grid-template-columns: 1.82fr 1fr;
+    gap: 36px;
+    align-items: stretch;
+}
+
+.hero-media {
+    width: 100%;
+    aspect-ratio: 16 / 10.2;
+    overflow: hidden;
+    background-color: #121216;
+    border-radius: 2px;
+}
+
+.hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 48px;
+    padding-top: 16px;
+}
+
+.hero-sidebar-bottom {
+    margin-top: auto;
+    padding-top: 64px;
+}
+
+.comeback-block {
+    margin-top: 72px;
+    max-width: 520px;
+}
+
+.milestones-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 68px;
+}
+
+/* Section 2: WHERE THEY WENT */
+
+.alumni-section {
+    padding-top: 112px;
+}
+
+.alumni-title {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: clamp(2rem, 3.2vw, 2.65rem);
+    font-weight: 400;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 32px;
+}
+
+.alumni-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 32px;
+}
+
+.alumni-card {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 18px 0 34px;
+}
+
+.alumni-name {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.alumni-tenure,
+.alumni-next {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #a1a1aa;
+}
+
+.alumni-next {
+    margin-top: 2px;
+}
+
+.alumni-footer-link {
+    margin-top: 16px;
+}
+
+/* Section 3: WATCH PARTIES */
+
+.watch-section {
+    padding-top: 120px;
+}
+
+.watch-header {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: end;
+    gap: 36px;
+    margin-bottom: 40px;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 228px;
+    gap: 16px;
+}
+
+.photo-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #121216;
+}
+
+.photo-card--featured {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.photo-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(6, 6, 8, 0.88) 0%,
+        rgba(6, 6, 8, 0.32) 38%,
+        rgba(6, 6, 8, 0) 68%
+    );
+    pointer-events: none;
+}
+
+.photo-caption {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 14px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #f4f4f6;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    margin-top: 64px;
+}
+
+.kpi-card {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 22px;
+}
+
+.kpi-value {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: clamp(2.85rem, 4.4vw, 3.85rem);
+    font-weight: 400;
+    line-height: 1;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.kpi-desc {
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #a1a1aa;
+    margin-bottom: 16px;
+}
+
+.kpi-source {
+    font-size: 12px;
+    color: #787882;
+}
+
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    margin-top: 56px;
+}
+
+.timeline-card {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 20px;
+}
+
+.timeline-kicker {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #787882;
+    margin-bottom: 10px;
+}
+
+.timeline-title {
+    font-family: "Anton", Impact, Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.timeline-desc {
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #a1a1aa;
+}
+
+/* Responsive Media Queries */
+
+@media (max-width: 1200px) {
+    body {
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+}
+
+@media (max-width: 1024px) {
+    body {
+        margin-left: 32px;
+        margin-right: 32px;
+    }
+
+    .fans-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-sidebar {
+        padding-top: 0;
+        gap: 32px;
+    }
+
+    .hero-sidebar-bottom {
+        padding-top: 0;
+    }
+
+    .milestones-grid,
+    .alumni-grid,
+    .kpi-grid,
+    .timeline-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 220px;
+    }
+
+    .photo-card--featured {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding-top: 84px;
+    }
+
+    .section-header,
+    .watch-header {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .milestones-grid,
+    .alumni-grid,
+    .kpi-grid,
+    .timeline-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .alumni-section {
+        padding-top: 76px;
+    }
+
+    .watch-section {
+        padding-top: 84px;
+    }
+
+    .bento-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 230px;
+    }
+
+    .photo-card--featured {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
