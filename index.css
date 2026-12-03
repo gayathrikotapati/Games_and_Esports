@@ -666,7 +666,7 @@ body {
 
 .navbar {
     height: 50px;
-    width:700px;
+    width: 700px;
     max-width: 1200px;
     margin: 0;
     padding: 0 25px;
@@ -685,6 +685,7 @@ body {
     z-index: 1000;
 
     background-color: #08090b;
+    box-sizing: border-box;
 }
 
 .logo {
@@ -700,6 +701,7 @@ body {
 
 .logo h2 {
     font-size: 16px;
+    color: white;
 }
 
 .nav-links {
@@ -717,6 +719,110 @@ body {
 .nav-links a:hover {
     color: #2382B7;
     transform: scale(1.1);
+}
+
+/* Large Screens */
+@media screen and (min-width: 1200px) {
+    .navbar {
+        width: 900px;
+    }
+
+    .nav-links {
+        gap: 38px;
+    }
+}
+
+/* Laptop Screens */
+@media screen and (max-width: 1199px) {
+    .navbar {
+        width: 85%;
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        gap: 25px;
+    }
+}
+
+/* Tablet Screens */
+@media screen and (max-width: 768px) {
+    .navbar {
+        width: 95%;
+        padding: 0 15px;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo img {
+        height: 35px;
+    }
+
+    .logo h2 {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 576px) {
+    .navbar {
+        width: 95%;
+        height: 45px;
+        padding: 0 10px;
+    }
+
+    .logo {
+        gap: 5px;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    .logo h2 {
+        font-size: 11px;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+}
+
+/* Small Mobile Screens */
+@media screen and (max-width: 400px) {
+    .navbar {
+        width: 98%;
+        padding: 0 8px;
+    }
+
+    .logo img {
+        height: 25px;
+    }
+
+    .logo h2 {
+        font-size: 10px;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
 }
 
 
