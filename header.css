@@ -1,0 +1,820 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #08090b;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    margin-top: 50px;
+}
+
+/* BASIC STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 0;
+    background-color: #08090b;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    /* width: 100%; */
+    overflow-x: hidden;
+    
+}
+
+
+/* SEASON INTRODUCTION */
+
+.season-section {
+    padding: 40px;
+    min-height: 350px;
+}
+
+.season-year {
+    color: #999999;
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.season-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.season-left {
+    flex: 1.2;
+    min-width: 0;
+}
+
+.season-heading {
+    font-size: 65px;
+    font-weight: bold;
+    margin: 0;
+    color: #2382B7;
+}
+
+.season-right {
+    flex: 1;
+    min-width: 0;
+}
+
+.season-description {
+    font-size: 23px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-top: 20px;
+}
+
+.season-achievement {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.trophy-icon {
+    background-color: #2382B7;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation: trophyFloat 3s ease-in-out infinite;
+}
+
+@keyframes trophyFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-7px) rotate(5deg);
+    }
+}
+
+.season-achievement p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+/* TIMELINE SECTION */
+
+.timeline-section {
+    padding: 40px;
+    background-color: #111214;
+}
+
+.timeline-heading {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.timeline-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.event-card {
+    background-color: #202124;
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.event-card:hover {
+    transform: scale(1.05);
+    border-color: #2382B7;
+    z-index: 2;
+}
+
+.event-date {
+    color: #2382B7;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-top: 0;
+}
+
+.event-card h3 {
+    font-size: 23px;
+    line-height: 1.2;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.event-card h2 {
+    font-size: 25px;
+    line-height: 1.2;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.event-achievement {
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+
+/* MATCH SECTION */
+
+.match-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #08090b;
+    color: white;
+    width: 100%;
+    min-height: 600px;
+}
+
+/* Left side */
+
+.match-left {
+    flex: 1.05;
+    min-width: 0;
+    padding: 40px;
+}
+
+.tournament-name {
+    color: #999999;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* SOUL heading */
+
+.final-score {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.final-score span {
+    font-size: 250px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.final-score .rebels-score {
+    color: #2382B7;
+    font-size: 100px;
+}
+
+.opponent-score {
+    color: #eeeeee;
+}
+
+.score-dash {
+    color: #eeeeee;
+}
+
+/* Description */
+
+.match-description {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #bbbbbb;
+    margin-top: 35px;
+    margin-bottom: 55px;
+}
+
+/* Team values */
+
+.map-scores {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 3px solid #2382B7;
+    padding-top: 20px;
+}
+
+.map {
+    min-width: 0;
+}
+
+.map h3 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.map p {
+    color: #bbbbbb;
+    margin-top: 8px;
+}
+
+/* Match link */
+
+.match-link {
+    display: inline-block;
+    color: #999999;
+    margin-top: 25px;
+}
+
+/* Right side image */
+
+.match-right {
+    width: 40%;
+    min-width: 0;
+    height: 500px;
+    border-radius: 15px;
+    margin-right: 30px;
+}
+
+.match-right img {
+    width: 70%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius:15px ;
+    margin-left: 25px;
+    border:2px solid #2382B7;
+}
+
+
+/* WORLD BEATERS SECTION */
+
+.world-section {
+    background-color: #08090b;
+    color: white;
+    padding: 60px 9%;
+    width: 100%;
+}
+
+/* Top content */
+
+.world-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.world-title {
+    flex: 1.2;
+    min-width: 0;
+}
+
+.world-subtitle {
+    color: #aaaaaa;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.world-title h1 {
+    font-size: 65px;
+    margin: 20px 0;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.world-description {
+    flex: 1;
+    min-width: 0;
+}
+
+.world-description p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Bottom content */
+
+.world-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.world-image {
+    flex: 1.5;
+    min-width: 0;
+}
+
+.world-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+    border: 2px solid #2382B7;
+}
+
+.world-achievement {
+    flex: 1;
+    min-width: 0;
+}
+
+.world-achievement h2 {
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.world-achievement p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.world-achievement a {
+    color: #999999;
+    font-size: 12px;
+}
+
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media screen and (max-width: 1100px) {
+
+    /* Season */
+
+    .season-section {
+        padding: 30px;
+    }
+
+    .season-heading {
+        font-size: 50px;
+    }
+
+    .season-description {
+        font-size: 19px;
+    }
+
+    /* Timeline */
+
+    .timeline-section {
+        padding: 30px;
+    }
+
+    .timeline-container {
+        justify-content: center;
+    }
+
+    .event-card {
+        flex: 1 1 250px;
+    }
+
+    /* Match */
+
+    .match-section {
+        gap: 15px;
+    }
+
+    .match-left {
+        padding: 30px;
+    }
+
+    .match-description {
+        font-size: 18px;
+    }
+
+    /* World Beaters */
+
+    .world-section {
+        padding: 50px 5%;
+    }
+
+    .world-title h1 {
+        font-size: 50px;
+    }
+
+    .world-achievement h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* MOBILE DEVICES */
+
+@media screen and (max-width: 650px) {
+
+    /* Season */
+
+    .season-section {
+        padding: 30px 20px;
+    }
+
+    .season-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .season-left,
+    .season-right {
+        width: 100%;
+    }
+
+    .season-heading {
+        font-size: clamp(32px, 9vw, 42px);
+    }
+
+    .season-description {
+        font-size: 17px;
+    }
+
+    .season-achievement {
+        margin-top: 30px;
+    }
+
+    .season-achievement p {
+        font-size: 15px;
+    }
+
+
+    /* Timeline */
+
+    .timeline-section {
+        padding: 30px 20px;
+    }
+
+    .timeline-heading {
+        font-size: 28px;
+    }
+
+    .timeline-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .event-card {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 auto;
+        margin: 0;
+    }
+
+    .event-card h3 {
+        font-size: 21px;
+    }
+
+    .event-card h2 {
+        font-size: 24px;
+    }
+
+
+    /* Match */
+
+    .match-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        min-height: auto;
+    }
+
+    .match-left {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .final-score .rebels-score {
+        font-size: clamp(65px, 18vw, 110px);
+    }
+
+    .match-description {
+        font-size: 16px;
+        margin: 25px 0 35px;
+    }
+
+    .map-scores {
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .map {
+        flex: 1 1 65px;
+    }
+
+    .map h3 {
+        font-size: 18px;
+    }
+
+    .match-right {
+        width: 100%;
+        flex: none;
+        height: auto;
+        padding: 0 20px 20px;
+    }
+
+    .match-right img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+
+    /* World Beaters */
+
+    .world-section {
+        padding: 40px 20px;
+    }
+
+    .world-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .world-title,
+    .world-description {
+        width: 100%;
+    }
+
+    .world-title h1 {
+        font-size: clamp(34px, 9vw, 45px);
+    }
+
+    .world-description p {
+        font-size: 16px;
+    }
+
+    .world-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .world-image,
+    .world-achievement {
+        width: 100%;
+        flex: none;
+    }
+
+    .world-image img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .world-achievement h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* VERY SMALL MOBILE DEVICES */
+
+@media screen and (max-width: 380px) {
+
+    .season-heading {
+        font-size: 32px;
+    }
+
+    .timeline-section {
+        padding: 25px 15px;
+    }
+
+    .final-score .rebels-score {
+        font-size: 65px;
+    }
+
+    .map-scores {
+        gap: 12px;
+    }
+
+    .world-title h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+
+/* Navigation Bar */
+
+.navbar {
+    height: 50px;
+    width: 700px;
+    max-width: 1200px;
+    margin: 0;
+    padding: 0 25px;
+
+    border: 1px solid #292929;
+    border-radius: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+
+    background-color: #08090b;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    height: 45px;
+    width: auto;
+}
+
+.logo h2 {
+    font-size: 16px;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+}
+
+.nav-links a {
+    color: #c9c9c9;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2382B7;
+    transform: scale(1.1);
+}
+
+/* Large Screens */
+@media screen and (min-width: 1200px) {
+    .navbar {
+        width: 900px;
+    }
+
+    .nav-links {
+        gap: 38px;
+    }
+}
+
+/* Laptop Screens */
+@media screen and (max-width: 1199px) {
+    .navbar {
+        width: 85%;
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        gap: 25px;
+    }
+}
+
+/* Tablet Screens */
+@media screen and (max-width: 768px) {
+    .navbar {
+        width: 95%;
+        padding: 0 15px;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo img {
+        height: 35px;
+    }
+
+    .logo h2 {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 576px) {
+    .navbar {
+        width: 95%;
+        height: 45px;
+        padding: 0 10px;
+    }
+
+    .logo {
+        gap: 5px;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    .logo h2 {
+        font-size: 11px;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+}
+
+/* Small Mobile Screens */
+@media screen and (max-width: 400px) {
+    .navbar {
+        width: 98%;
+        padding: 0 8px;
+    }
+
+    .logo img {
+        height: 25px;
+    }
+
+    .logo h2 {
+        font-size: 10px;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+}

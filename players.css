@@ -1,0 +1,374 @@
+/* Players Section */
+
+.players-container {
+    padding: 20px;
+    background-color: #08090b;
+}
+
+.players-container h1 {
+    font-size: 45px;
+}
+
+.light {
+    color: #2382B7;
+}
+
+.players-intro {
+    color: lightblue;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.players {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #151c25;
+    border: 1px solid #34404d;
+    border-radius: 5px;
+    padding: 10px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-color: #2382B7;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+}
+
+.card h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #aeb8c8;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.coach {
+    margin-top: 35px;
+}
+
+.coach-info {
+    color: #aeb8c8;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+
+/* About Soul Section */
+
+.soul-section {
+    background-color: #0b0c0d;
+    padding: 60px 40px;
+}
+
+.soul-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.soul-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.soul-kicker {
+    color: #888888;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.soul-heading {
+    font-size: 64px;
+    line-height: 1;
+}
+
+.soul-top-right {
+    width: 48%;
+    text-align: center;
+}
+
+.soul-subtitle {
+    color: #d4d4d4;
+    font-size: 16px;
+}
+
+.soul-content {
+    display: flex;
+    gap: 50px;
+}
+
+.soul-left,
+.soul-right {
+    width: 50%;
+}
+
+.soul-row {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-top: 1px solid #2a2a2a;
+}
+
+.soul-stat-title {
+    width: 170px;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.soul-stat-text {
+    color: #e35d35;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.soul-stat-text p {
+    color: #d4d4d4;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.soul-stat-text .soul-note {
+    color: #888888;
+    font-size: 13px;
+}
+
+.soul-video {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    display: block;
+    background-color:#08090b;
+}
+
+.soul-caption {
+    color: #888888;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+/* Life at Soul Section */
+
+.life-section {
+    background-color: #0b0c0d;
+    padding: 60px 40px;
+}
+
+.life-container {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.life-heading {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.life-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.life-subtitle {
+    color: #999999;
+    font-size: 14px;
+}
+
+.life-cards {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 15px;
+}
+
+.life-card {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+.life-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.life-caption {
+    color: #cccccc;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+
+/* Tablet Screen */
+
+@media screen and (max-width: 900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+     body {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .players {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .soul-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .soul-top-right {
+        width: 100%;
+        text-align: left;
+    }
+
+    .soul-heading {
+        font-size: 48px;
+    }
+
+    .soul-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .soul-left,
+    .soul-right {
+        width: 100%;
+    }
+}
+
+
+/* Mobile Screen */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        margin: 10px 12px;
+        padding: 8px 14px;
+        height: auto;
+        min-height: 54px;
+        border-radius: 32px;
+    }
+    body {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    .logo {
+        gap: 0;
+    }
+
+    .logo h2 {
+        display: none;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        margin-left: auto;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .players {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .players-container h1 {
+        font-size: 30px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .coach-info {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .soul-section {
+        padding: 40px 20px;
+    }
+
+    .soul-heading {
+        font-size: 36px;
+    }
+
+    .soul-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .soul-stat-title {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .soul-stat-title br {
+        display: none;
+    }
+
+    .soul-video {
+        height: 350px;
+    }
+
+    .life-section {
+        padding: 40px 20px;
+    }
+
+    .life-heading {
+        font-size: 30px;
+    }
+
+    .life-card {
+        width: 220px;
+    }
+
+    .life-img {
+        height: 250px;
+    }
+}

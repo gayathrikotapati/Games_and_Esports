@@ -1597,12 +1597,12 @@ html {
     scroll-behavior: smooth;
 }
 
-#players,
+/* #players,
 #about,
 #life,
 #shop {
     scroll-margin-top: 90px;
-}
+} */
 
 @media screen and (max-width: 900px) {
 
@@ -1810,6 +1810,7 @@ html {
 
 }
 
+/* shop section */
 
 .background {
     background-color: #08090b;
